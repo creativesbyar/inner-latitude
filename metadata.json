@@ -1,0 +1,8 @@
+{
+  "name": "Inner Latitude - Nervous System Regulation Retreat",
+  "description": "A structured nervous system regulation retreat for professionals in Chiang Mai, Thailand, featuring a Jungian Integration AI Companion.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
